@@ -4,7 +4,7 @@
 
 ### Stabel
 ### Beta
-### Outdated
+### Nightly
 
 ## Documentation
 
