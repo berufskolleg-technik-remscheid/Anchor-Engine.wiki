@@ -1,0 +1,1 @@
+&copy; [GalaxyLPS](github.com/GalaxyLPS) 2019
