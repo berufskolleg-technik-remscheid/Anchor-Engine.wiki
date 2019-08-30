@@ -7,7 +7,7 @@
 ### Beta
  - There are no beta releases yet
 ### Nightly
- - There are no stable releases yet
+ - There are no nightly releases yet
 
 ## Documentation
 
